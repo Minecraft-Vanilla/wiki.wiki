@@ -3,8 +3,8 @@ Players who are members of the Patreon community receive the rank of '**Donator*
 * **Username in gold**
 * **Priority queue access** (If the server is full)
 * **Chat Features**:
-    - Allowed to use colors and formats in the chat (responsibly)
-    - Allowed to link inventory and enderchest in chat
+    - Allowed to use colors and formats in the chat
+    - Allowed to use **[inventory]** and **[ender]** in chat
 * **Additional animations**:
     - Access /sit to sit anywhere
     - Access /crawl to crawl on the ground
