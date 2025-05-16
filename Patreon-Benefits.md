@@ -6,8 +6,9 @@ Players who are members of the Patreon community receive the rank of '**Donator*
     - Allowed to use colors and formats in the chat
     - Allowed to use **[inventory]** and **[ender]** in chat
 * **Additional animations**:
-    - Access /sit to sit anywhere
-    - Access /crawl to crawl on the ground
+    - Can **sit in top** of players
+    - Access to **/spin** command
+    - Access to **/crawl** command
     - Sit on top of other players
 * **Additional benefits for LiveKit**:
     - Chat on the server when you are offline
