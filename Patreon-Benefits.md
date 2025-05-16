@@ -3,7 +3,8 @@ Players who are members of the Patreon community receive the rank of '**Donator*
 * **Username in gold**
 * **Priority queue access** (If the server is full)
 * **Chat Features**:
-    - Allowed to use colors and formats in the chat
+    - Allowed to highlight words in global chat
+    - Allowed to use colors and formats in signs
     - Allowed to use **[inventory]** and **[ender]** in chat
 * **Additional animations**:
     - Can **sit in top** of players
